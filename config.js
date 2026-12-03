@@ -63,7 +63,7 @@ window.SITE_CONFIG = {
     heroVideoPoster: "",
     heroVideoAlt: "Autoplay preview video (academic project)",
     videoCaption:
-      "Autoplay preview (≈20 seconds): raw video → Traffic Simulation → Blender → Unity → Results"
+      "Autoplay preview (approximately 20 seconds) of the traffic simulation in SUMO."
   },
 
   caseStudy: {
@@ -175,27 +175,25 @@ results: {
   subtitle:
     "Comparison of three SUMO simulation scenarios at E206: a 100% HDV baseline, a 100% CAV fleet, and an HDV scenario with revised traffic signal timing. Results are based on 36 complete 100-second observations.",
 
-  charts: {
-    left: {
-      title: "Scenario 1 — HDV vs CAV Speed-Density Comparison",
-      src: "assets/img/image6.jpg",
-      alt: "SUMO speed-density comparison between 100% HDV and 100% CAV traffic scenarios."
+    charts: {
+      left: {
+        title: "HDV baseline",
+        src: "assets/img/image6.jpg",
+        alt: "E206 HDV baseline scatter plot, mean speed in km/h versus mean density in vehicles/km."
+      },
+      right: {
+        title: "100% AV/CAV",
+        src: "assets/img/image7.jpg",
+        alt: "E206 AV/CAV scatter plot on the same speed and density scales as the baseline."
+      }
     },
-    right: {
-      title: "Scenario 2 — HDV Baseline vs Revised Signal Timing",
-      src: "assets/img/image7.jpg",
-      alt: "SUMO speed-density comparison between original HDV traffic and HDV traffic with revised J1 signal timing."
-    }
-  },
-
   discussionTitle: "Discussion",
-  discussionBullets: [
-    "The HDV baseline recorded an average speed of 9.114 km/h and a mean density of 73.73 vehicles/km on E206.",
-    "The CAV scenario increased average speed to 10.095 km/h and reduced mean density to 65.63 vehicles/km compared with the HDV baseline.",
-    "The revised signal timing produced the strongest improvement, increasing average speed to 12.622 km/h and reducing density to 50.93 vehicles/km.",
-    "The signal intervention also reduced the total recorded waiting-time sum from 5,114.3 to 3,029.7 seconds across the 36 observations.",
-    "Results suggest that autonomous vehicle behaviour and optimized signal timing can improve traffic conditions, although further testing is needed to evaluate impacts across the entire intersection."
-  ]
+    discussionBullets: [
+      "The 100% AV/CAV case averaged 10.012 km/h versus 9.697 km/h at baseline. Density fell slightly, from 67.07 to 66.04 vehicles/km, while the sum of edge waiting times rose from 4,412.0 to 4,781.2 vehicle-seconds.",
+      "The HDV timing intervention averaged 12.639 km/h and 51.40 vehicles/km. The sum of E206 waiting time fell to 3,036.7 vehicle-seconds, about 31% below baseline.",
+      "Higher-density observations generally coincided with lower speeds. The model uses a single seed, one demand pattern and the two extreme fleet mixes. The green transfer can shift delay to other approaches.",
+      "A next test would repeat the comparison under several demand levels and seeds, then compare delay and queues on every J1 approach before recommending a timing change."
+    ]
 },
 
 team: {
