@@ -217,7 +217,7 @@ team: {
   ],
 
   repoLabel: "Project Repository",
-  repoUrl: "https://github.com/JarkyTheGoat/RithikKottaram"
+  repoUrl: "https://github.com/JarkTheGoat/Group08-MiniProjectA"
 }
 };
 
